@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "ProjetoCameraArmazenamento",
+    "slug": "ProjetoCameraArmazenamento",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "plugins": [
+      [
+        "react-native-vision-camera",
+        {
+          "cameraPermissionText": "$(PRODUCT_NAME) necesita acceso a la cámara para funcionar",
+          "microphonePermissionText": "$(PRODUCT_NAME) necesita acceso al micrófono para grabar videos"
+        }
+      ]
+    ],
+    "permissions": [
+      "camera",
+      "microphone"
+    ],
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "$(PRODUCT_NAME) necesita acceso a la cámara para funcionar"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "android.permission.CAMERA"
+      ],
+      "package": "com.coralreefsbr.ProjetoCameraArmazenamento"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "1f2a7038-b236-4630-be0f-652a9b0dbf81"
+      }
+    }
+  }
+}
